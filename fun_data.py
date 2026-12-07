@@ -1,0 +1,243 @@
+"""Content banks for the fun commands. Facts and trivia are kept to well-established, easy-to-verify statements."""
+from __future__ import annotations
+
+JOKES = [
+    "Why do programmers prefer dark mode? Because light attracts bugs.",
+    "I told my computer I needed a break. Now it won't stop sending me vacation ads.",
+    "Why did the developer go broke? Because he used up all his cache.",
+    "There are 10 kinds of people: those who understand binary and those who don't.",
+    "A SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'",
+    "Why was the JavaScript developer sad? Because he didn't Node how to Express himself.",
+    "How many programmers does it take to change a light bulb? None, that's a hardware problem.",
+    "Why do Java developers wear glasses? Because they can't C#.",
+    "I would tell you a UDP joke, but you might not get it.",
+    "Why did the scarecrow win an award? He was outstanding in his field.",
+    "What do you call a fake noodle? An impasta.",
+    "Why don't scientists trust atoms? Because they make up everything.",
+    "I'm reading a book about anti-gravity. It's impossible to put down.",
+    "What did the ocean say to the beach? Nothing, it just waved.",
+    "Why did the bicycle fall over? It was two-tired.",
+    "What do you call cheese that isn't yours? Nacho cheese.",
+]
+DAD_JOKES = [
+    "I'm afraid for the calendar. Its days are numbered.",
+    "Did you hear about the restaurant on the moon? Great food, no atmosphere.",
+    "I used to hate facial hair, but then it grew on me.",
+    "What do you call a bear with no teeth? A gummy bear.",
+    "I only know 25 letters of the alphabet. I don't know y.",
+    "Why can't you hear a pterodactyl go to the bathroom? Because the P is silent.",
+    "What did one wall say to the other wall? I'll meet you at the corner.",
+    "I got a job at a bakery because I kneaded dough.",
+    "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+    "What do you call a dinosaur that crashes his car? Tyrannosaurus wrecks.",
+    "How does a penguin build its house? Igloos it together.",
+    "I wondered why the baseball was getting bigger. Then it hit me.",
+]
+PUNS = [
+    "I used to be a banker, but I lost interest.",
+    "Time flies like an arrow. Fruit flies like a banana.",
+    "I'm reading a book on the history of glue. I can't put it down.",
+    "The graveyard is so crowded that people are dying to get in.",
+    "A boiled egg in the morning is hard to beat.",
+    "I wanted to learn to juggle, but it was too much to handle.",
+    "Broken pencils are pointless.",
+    "The shovel was a ground-breaking invention.",
+    "I'd tell you a chemistry joke, but I know I wouldn't get a reaction.",
+    "Why did the coffee file a police report? It got mugged.",
+]
+FACTS = [
+    "Honey barely spoils: properly sealed honey can stay good for years.",
+    "Octopuses have three hearts and blue blood.",
+    "A day on Venus is longer than a year on Venus.",
+    "Bananas are botanically berries, but strawberries are not.",
+    "Sharks existed before trees did.",
+    "The Eiffel Tower can grow taller in summer because heat expands its iron.",
+    "Wombat droppings are cube-shaped.",
+    "Sound cannot travel through the vacuum of space.",
+    "Lightning is hotter than the surface of the Sun.",
+    "A group of flamingos is called a flamboyance.",
+    "The shortest war in history, between Britain and Zanzibar in 1896, lasted under an hour.",
+    "Antarctica is the driest continent on Earth.",
+    "A single teaspoon of a neutron star would weigh billions of tonnes.",
+    "Butterflies taste with their feet.",
+    "Russia spans eleven time zones.",
+    "The Pacific Ocean is larger than all of Earth's land combined.",
+    "Venus rotates in the opposite direction to most planets in the Solar System.",
+    "Cows have best friends and get stressed when separated from them.",
+    "Your stomach gets a new lining every few days.",
+    "Mount Everest is not the farthest point from Earth's center; Chimborazo is.",
+]
+QUOTES = [
+    "Small steps every day beat big plans you never start.",
+    "You don't have to be perfect to be great. You just have to begin.",
+    "Discipline is choosing what you want most over what you want now.",
+    "Progress, not perfection.",
+    "The best time to plant a tree was twenty years ago. The second best time is now.",
+    "Done is better than perfect.",
+    "Be the kind of person your future self will thank.",
+    "Every expert was once a beginner.",
+    "Failure is feedback in disguise.",
+    "Consistency turns ordinary effort into extraordinary results.",
+    "Do something today that your future self will be proud of.",
+    "A calm mind sees more clearly than a busy one.",
+]
+ADVICE = [
+    "Drink some water right now. Your brain will thank you.",
+    "Back up your important files today, not tomorrow.",
+    "If you're stuck on a bug, explain it out loud to a rubber duck.",
+    "Take a five-minute walk. Fresh air solves a surprising number of problems.",
+    "Sleep is a feature, not a bug. Protect it.",
+    "Write down tomorrow's top three tasks before you stop working today.",
+    "Don't compare your chapter one to someone else's chapter twenty.",
+    "Learn one keyboard shortcut a day. It adds up fast.",
+    "Say thank you more often. It costs nothing.",
+    "Read the error message slowly. It usually tells you what's wrong.",
+    "Stretch your back and shoulders. Your future self will be grateful.",
+    "Finish what you started before starting something new.",
+]
+COMPLIMENTS = [
+    "You have a great sense of humor.", "You make hard things look easy.", "Your curiosity is contagious.",
+    "You're the kind of person people are glad to meet.", "You light up the room just by being in it.",
+    "Your ideas are genuinely creative.", "You're stronger than you think.", "You always know how to make people feel welcome.",
+    "You have excellent taste.", "You're a fantastic problem solver.", "People are lucky to have you around.",
+    "You handle challenges with real grace.",
+]
+ROASTS = [
+    "You're the reason the 'are you sure?' prompt exists.",
+    "You bring everyone together. Mostly to ask where you've gone.",
+    "If procrastination were a sport, you'd still show up late.",
+    "Your Wi-Fi password is probably 'password1', isn't it?",
+    "You're like a cloud: when you disappear, it's a beautiful day. (Just kidding, we love you.)",
+    "You type 'brb' and return a week later.",
+    "You have the confidence of a developer who just said 'it works on my machine'.",
+    "Your search history is just 'how to' followed by things you already know.",
+    "You'd lose a staring contest to a loading screen.",
+    "You read the manual only after breaking the device.",
+]
+FORTUNES = [
+    "A pleasant surprise is waiting for you.", "Good news will arrive from far away.", "Today, a small risk will pay off.",
+    "Someone is thinking of you fondly.", "Your hard work is about to be noticed.", "A new opportunity is closer than you think.",
+    "Patience will bring you what force cannot.", "An old friend will reach out soon.", "Trust your instincts this week.",
+    "A door you thought closed will open again.", "Laughter is on its way to you.", "Your next idea will be a good one.",
+]
+WOULD_YOU_RATHER = [
+    "Would you rather be able to fly or be invisible?", "Would you rather always be 10 minutes late or 20 minutes early?",
+    "Would you rather have unlimited pizza or unlimited tacos for life?", "Would you rather live in space or under the sea?",
+    "Would you rather never use social media again or never watch another movie?", "Would you rather speak every language or play every instrument?",
+    "Would you rather have a rewind button or a pause button for your life?", "Would you rather be the smartest or the funniest person in the room?",
+    "Would you rather lose your phone or lose your wallet for a week?", "Would you rather explore the deep ocean or outer space?",
+    "Would you rather only whisper or only shout?", "Would you rather have a personal chef or a personal driver?",
+    "Would you rather time-travel to the past or to the future?", "Would you rather always have to sing or always have to dance instead of walking?",
+]
+TRUTHS = [
+    "What's the most embarrassing thing you've done online?", "What's a skill you wish you had?", "What's the last lie you told?",
+    "What's your biggest fear?", "What's the weirdest dream you remember?", "Who was your first celebrity crush?",
+    "What's something you've never told anyone in this server?", "What's your most-used emoji and why?",
+    "What's the worst gift you've ever received?", "What's a habit you're trying to break?", "What's your guilty-pleasure song?",
+    "What was your most awkward moment at school or work?",
+]
+DARES = [
+    "Change your nickname to something silly for an hour.", "Send the last emoji you used five times.",
+    "Type the next three messages with your eyes closed.", "Talk only in questions for the next ten minutes.",
+    "Post your most recent screenshot's description (not the image).", "Say something nice about the person above you.",
+    "Write a two-line poem about this server.", "Use only emojis for your next five messages.",
+    "Speak like a pirate for the next ten minutes.", "Post a fun fact you know right now.",
+    "Describe your day using only movie titles.", "Compliment three different people in this channel.",
+]
+TOPICS = [
+    "What's the best thing you've eaten this month?", "If you could master any skill overnight, what would it be?",
+    "What game have you replayed the most?", "What's a small thing that made your week better?",
+    "What's the best advice you've ever received?", "Which fictional world would you most like to visit?",
+    "What's something you've learned recently?", "Which song never gets old for you?",
+    "What would your perfect weekend look like?", "What's your favorite way to relax?",
+    "If you could have dinner with anyone, who would it be?", "What's a hobby you'd love to pick up?",
+]
+SHOWER_THOUGHTS = [
+    "Your future self is watching you right now through memories.", "Every 'quick five-minute break' is a lie we tell ourselves.",
+    "The word 'queue' is just 'Q' followed by four silent letters.", "Nobody has ever seen their own face without a reflection or a camera.",
+    "We call it 'rush hour' even though nobody is moving.", "Your phone has more computing power than the machines that sent people to the Moon.",
+    "A cloud storage service is just someone else's hard drive.", "You can't tickle yourself, but you can still be ticklish.",
+]
+PICKUP_LINES = [
+    "Are you a keyboard? Because you're just my type.", "Are you a loop? Because I keep coming back to you.",
+    "Do you believe in love at first sight, or should I run my code again?", "Are you Wi-Fi? Because I'm feeling a connection.",
+    "You must be a compiler, because you turn my errors into something beautiful.", "Are you a bug? Because you're stuck in my head.",
+    "Is your name Google? Because you have everything I've been searching for.", "Are you a campfire? Because you're hot and I want s'more.",
+]
+NEVER_HAVE_I_EVER = [
+    "Never have I ever stayed up all night to finish a game.", "Never have I ever sent a message to the wrong person.",
+    "Never have I ever pretended to be sick to skip something.", "Never have I ever forgotten someone's name right after hearing it.",
+    "Never have I ever laughed at the wrong moment.", "Never have I ever walked into a glass door.",
+    "Never have I ever fallen asleep during a movie.", "Never have I ever lost a game and blamed the lag.",
+]
+RIDDLES = [
+    ("What has keys but can't open locks?", "A piano (or a keyboard)."),
+    ("What gets wetter the more it dries?", "A towel."),
+    ("What has hands but can't clap?", "A clock."),
+    ("What can you catch but not throw?", "A cold."),
+    ("What has a head and a tail but no body?", "A coin."),
+    ("The more you take, the more you leave behind. What am I?", "Footsteps."),
+    ("What goes up but never comes down?", "Your age."),
+    ("What has many teeth but can't bite?", "A comb."),
+    ("What runs but never walks?", "Water (a river)."),
+    ("What belongs to you but is used more by others?", "Your name."),
+    ("I'm tall when I'm young and short when I'm old. What am I?", "A candle."),
+    ("What has one eye but can't see?", "A needle."),
+]
+EIGHT_BALL = [
+    "It is certain.", "Without a doubt.", "Yes, definitely.", "You may rely on it.", "As I see it, yes.", "Most likely.",
+    "Outlook good.", "Signs point to yes.", "Reply hazy, try again.", "Ask again later.", "Better not tell you now.",
+    "Cannot predict now.", "Don't count on it.", "My reply is no.", "My sources say no.", "Outlook not so good.", "Very doubtful.",
+]
+ADJECTIVES = ["Brave", "Clever", "Swift", "Silent", "Golden", "Cosmic", "Mighty", "Lucky", "Fuzzy", "Electric", "Frosty", "Wild"]
+NOUNS = ["Falcon", "Panda", "Comet", "Wizard", "Tiger", "Pixel", "Ranger", "Phoenix", "Otter", "Knight", "Dragon", "Robot"]
+WORDS = [
+    "python", "discord", "server", "keyboard", "monitor", "network", "gateway", "channel", "message", "library", "program",
+    "variable", "function", "compile", "database", "internet", "browser", "pixel", "galaxy", "planet", "rocket", "orbit",
+    "island", "forest", "river", "mountain", "castle", "dragon", "wizard", "knight", "pirate", "treasure", "puzzle",
+    "rainbow", "thunder", "blizzard", "volcano", "diamond", "guitar", "piano", "violin", "journey", "adventure", "mystery",
+    "lantern", "compass", "harbor", "meadow", "canyon", "glacier", "tornado", "bicycle", "airplane", "submarine", "festival",
+]
+
+# (question, [options...], index of the correct option)
+TRIVIA = [
+    ("What is the capital of Australia?", ["Sydney", "Canberra", "Melbourne", "Perth"], 1),
+    ("How many bits are in a byte?", ["4", "8", "16", "32"], 1),
+    ("What is the chemical symbol for gold?", ["Ag", "Au", "Gd", "Go"], 1),
+    ("Which planet is the largest in our Solar System?", ["Saturn", "Neptune", "Jupiter", "Earth"], 2),
+    ("Who wrote 'Hamlet'?", ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"], 1),
+    ("In which year did World War II end?", ["1918", "1939", "1945", "1955"], 2),
+    ("What is the fastest land animal?", ["Lion", "Cheetah", "Horse", "Leopard"], 1),
+    ("What is binary 1010 in decimal?", ["8", "10", "12", "14"], 1),
+    ("What does HTML stand for?", ["HyperText Markup Language", "High Tech Modern Language", "Hyper Transfer Markup Logic", "Home Tool Markup Language"], 0),
+    ("Which planet is known as the Red Planet?", ["Venus", "Mars", "Mercury", "Jupiter"], 1),
+    ("What is the smallest prime number?", ["0", "1", "2", "3"], 2),
+    ("What is the hardest natural substance?", ["Gold", "Iron", "Diamond", "Quartz"], 2),
+    ("Which is the largest ocean?", ["Atlantic", "Indian", "Arctic", "Pacific"], 3),
+    ("Who wrote '1984'?", ["George Orwell", "Aldous Huxley", "Ray Bradbury", "H. G. Wells"], 0),
+    ("What is the square root of 144?", ["10", "11", "12", "14"], 2),
+    ("At what temperature does water boil at sea level (°C)?", ["90", "100", "110", "120"], 1),
+    ("Who painted the Mona Lisa?", ["Michelangelo", "Raphael", "Leonardo da Vinci", "Vincent van Gogh"], 2),
+    ("What is the currency of Japan?", ["Won", "Yuan", "Yen", "Ringgit"], 2),
+    ("Who created the Python programming language?", ["Guido van Rossum", "Linus Torvalds", "James Gosling", "Bjarne Stroustrup"], 0),
+    ("Which is the largest country by area?", ["Canada", "China", "United States", "Russia"], 3),
+    ("How many continents are there?", ["5", "6", "7", "8"], 2),
+    ("Which gas do plants absorb from the air for photosynthesis?", ["Oxygen", "Carbon dioxide", "Nitrogen", "Helium"], 1),
+    ("Which river flows through Cairo?", ["Nile", "Tigris", "Danube", "Amazon"], 0),
+    ("What is the chemical symbol for iron?", ["Ir", "In", "Fe", "I"], 2),
+    ("Which planet is famous for its rings?", ["Mars", "Saturn", "Venus", "Mercury"], 1),
+    ("How many sides does a hexagon have?", ["5", "6", "7", "8"], 1),
+    ("Who was the first person to walk on the Moon?", ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "Michael Collins"], 2),
+    ("Which HTTP status code means 'Not Found'?", ["200", "301", "403", "404"], 3),
+    ("Which data structure works on a first-in, first-out basis?", ["Stack", "Queue", "Tree", "Heap"], 1),
+    ("What does a light-year measure?", ["Time", "Speed", "Distance", "Brightness"], 2),
+    ("What is the largest mammal?", ["African elephant", "Blue whale", "Giraffe", "Orca"], 1),
+    ("What is the capital of Canada?", ["Toronto", "Vancouver", "Ottawa", "Montreal"], 2),
+    ("What is the smallest country in the world by area?", ["Monaco", "Vatican City", "San Marino", "Liechtenstein"], 1),
+    ("What is the freezing point of water in °F?", ["0", "22", "32", "42"], 2),
+    ("How many players per side are on the field in a soccer match?", ["9", "10", "11", "12"], 2),
+    ("What is the chemical formula for water?", ["HO2", "H2O", "OH", "H2O2"], 1),
+    ("In which country is the Great Wall located?", ["Japan", "India", "Mongolia", "China"], 3),
+    ("Which organ pumps blood around the body?", ["Liver", "Lungs", "Heart", "Kidney"], 2),
+    ("What does CPU stand for?", ["Central Processing Unit", "Computer Personal Unit", "Core Power Utility", "Central Program Updater"], 0),
+]
